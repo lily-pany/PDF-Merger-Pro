@@ -1,0 +1,6 @@
+# Sample instructions for PDF Merger Pro
+source: notes
+output: shared/latest-digest.pdf
+review:
+  - note: "Triage meeting notes"
+  - note: "Weekly summary"
