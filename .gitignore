@@ -1,0 +1,18 @@
+# Common temporary files
+*.log
+*.tmp
+
+# Python caches and build
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+env/
+
+# Extras
+.DS_Store
+AGENTS.md
